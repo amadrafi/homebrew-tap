@@ -1,7 +1,7 @@
 # Made by packaging/homebrew/make_cask.py in https://github.com/amadrafi/FastQubes: change it there.
 cask "fastqubes" do
-  version "0.3.1"
-  sha256 "796c2b20177111a62d08de050ccf54727b22a9e63fc78ba0283ed41032768a17"
+  version "0.3.2"
+  sha256 "51ed7528c2ee8e3240763c2e5ea61c6c28b34e0df2a69f4bf77abfa16ec0d106"
 
   url "https://github.com/amadrafi/FastQubes/releases/download/v#{version}/FastQubes-#{version}.tar.xz"
   name "FastQubes"
